@@ -1,0 +1,15 @@
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: This is a revocation certificate
+
+iQG2BCABCAAgFiEEeJKQDt1xpVQSsczEJg6kyK/nEl0FAmkClRoCHQIACgkQJg6k
+yK/nEl3tIwwAmF0OcS/FuZik8OSwnQZMyK2Av9Xuu7+dZZoBcb5lEcgAiXrOf+Co
+1U2fnf0SHjcemKeiIncgabgOJWfjyGMaItlqfn9g3l8wX0brq2Pj8zAvCwoKB+2k
+4XXFk4MdMf+laKowe/xLkKh/QRnRHaWCQz8u1/Sd5h2bOt5CxfKzuaXxznb7C9Z6
+vYu5sfX/2WxYR0Zz35qejxMx0YrOvkXfxTTcTQyfEt7tfTktzJhFnTfoWEbOTcdR
+2UK3MeyOxeDJujgS48FzUuKtJAr1xKVVoIk6cof91SgV4sqz+eOEglVs6gsztZtN
+4ppBUKYyc8PGGB1Qc19YH/Y2DG9rZSv2x3szLbqYxOSGcAJm/cfyr7A/pZfjVSgb
+EoBInH4ZgQa+n9wEOty+GfUL6gcOS9VrSUebnJibPQNmAg1nZLyDdCzoFLt1kwD5
+Oz8TrZC1Myq6xeh6xw8CuRlXGmiKa8LOi/MNg3bDJWZ7WTx2DozFW5pGfYiHO1n6
+/gV8Jnjw8qNV
+=6274
+-----END PGP PUBLIC KEY BLOCK-----
